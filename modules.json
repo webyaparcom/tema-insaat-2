@@ -1499,7 +1499,8 @@
         "vurguText": "var(--mx-site-text, #111318)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-text, #111318)",
-        "color": "var(--mx-site-bg, #ffffff)"
+        "color": "var(--mx-site-bg, #ffffff)",
+        "logoimg": ""
       },
       "data": [],
       "id": "0e3vi3",
@@ -2455,7 +2456,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-text, #111318)",
-        "text": "var(--mx-site-bg, #ffffff)",
+        "text": {
+          "tr": "İki iş günü içinde dönüş. Teslim süresi sözleşmede yazılıdır; konutta en fazla 48 ay. Görseller temsilidir.",
+          "en": "We reply within two business days. The delivery period is written in the contract; at most 48 months for housing. Images are representative.",
+          "ar": "نردّ خلال يومي عمل. مدة التسليم مكتوبة في العقد؛ 48 شهرًا كحدٍّ أقصى للمساكن. الصور تمثيلية."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "kat-planlari",
         "number": "903420000000",
@@ -3858,8 +3863,8 @@
       "name": "Değer Dev Yazı — büyük başlık satırları, hover'da kayan ikon",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -4003,7 +4008,7 @@
       "local": "body",
       "desing": {
         "img": "insaat-kat-plani.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Daire tipleri",
@@ -4691,7 +4696,7 @@
       "local": "body",
       "desing": {
         "img": "insaat-hero-santiye.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Mavera Yapı",
@@ -4968,7 +4973,128 @@
         "showsocial": true,
         "yaziRenk": "var(--mx-site-primary, #2563eb)",
         "bgcolor": "var(--mx-site-surface-2, #ecebe7)",
-        "color": "var(--mx-site-text, #141414)"
+        "color": "var(--mx-site-text, #141414)",
+        "stil": "koyu",
+        "nlShow": true,
+        "nlGonderim": "mailto",
+        "about": {
+          "tr": "Konut ve ticari projelerde sözleşmeli teslim, belgeli kalite ve aylık ilerleme paylaşımı. Kurgusal demo firma; görseller temsilidir.",
+          "en": "Contractual delivery, certified quality and monthly progress sharing on housing and commercial projects. Fictional demo firm; images are representative.",
+          "ar": "تسليم تعاقدي وجودة موثّقة ومشاركة شهرية للتقدّم في المشاريع السكنية والتجارية. شركة تجريبية افتراضية؛ الصور تمثيلية."
+        },
+        "address": {
+          "tr": "İnönü Caddesi No: 112, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "112 Inonu Avenue, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "شارع إينونو رقم 112، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "phone": "+90 342 000 00 00",
+        "email": "bilgi@maverayapi.example",
+        "legal": [
+          {
+            "name": {
+              "tr": "KVKK",
+              "en": "Privacy (KVKK)",
+              "ar": "حماية البيانات"
+            },
+            "href": "kisiselveriler"
+          },
+          {
+            "name": {
+              "tr": "Gizlilik",
+              "en": "Privacy policy",
+              "ar": "سياسة الخصوصية"
+            },
+            "href": "gizlilikpolitikasi"
+          },
+          {
+            "name": {
+              "tr": "Yasal uyarı",
+              "en": "Legal notice",
+              "ar": "إشعار قانوني"
+            },
+            "href": "yasaluyari"
+          }
+        ],
+        "nlTitle": {
+          "tr": "Haberdar olun",
+          "en": "Stay informed",
+          "ar": "ابقَ على اطلاع"
+        },
+        "nlText": {
+          "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
+        "nlKvkk": {
+          "tr": "E-postanız yalnızca duyuru göndermek için kullanılır; dilediğiniz an listeden çıkabilirsiniz.",
+          "en": "Your e-mail is used only to send announcements; you can leave the list at any time.",
+          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت."
+        },
+        "services": [
+          {
+            "name": {
+              "tr": "Konut projeleri",
+              "en": "Housing projects",
+              "ar": "المشاريع السكنية"
+            },
+            "href": "projelerimiz"
+          },
+          {
+            "name": {
+              "tr": "Ticari yapılar",
+              "en": "Commercial buildings",
+              "ar": "المباني التجارية"
+            },
+            "href": "tamamlanan"
+          },
+          {
+            "name": {
+              "tr": "Şantiye ilerlemesi",
+              "en": "Site progress",
+              "ar": "تقدّم الموقع"
+            },
+            "href": "insaat-ilerleme"
+          },
+          {
+            "name": {
+              "tr": "Kat planları",
+              "en": "Floor plans",
+              "ar": "مخططات الطوابق"
+            },
+            "href": "kat-planlari"
+          }
+        ],
+        "hours": [
+          {
+            "days": {
+              "tr": "Pazartesi – Cuma",
+              "en": "Monday – Friday",
+              "ar": "الاثنين – الجمعة"
+            },
+            "time": "08:30 – 18:00"
+          },
+          {
+            "days": {
+              "tr": "Cumartesi",
+              "en": "Saturday",
+              "ar": "السبت"
+            },
+            "time": "09:00 – 13:00"
+          },
+          {
+            "days": {
+              "tr": "Pazar",
+              "en": "Sunday",
+              "ar": "الأحد"
+            },
+            "time": {
+              "tr": "Kapalı",
+              "en": "Closed",
+              "ar": "مغلق"
+            }
+          }
+        ],
+        "radius": "4px"
       },
       "data": [],
       "id": "bgw4uk",
